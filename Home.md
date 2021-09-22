@@ -8,7 +8,7 @@
 
 - Background Render Code
 
-{`
+`
 public class Background_Render : MonoBehaviour
 {
     private MeshRenderer render;
@@ -27,8 +27,8 @@ public class Background_Render : MonoBehaviour
     {
         offset += Time.deltaTime * speed;
         render.material.mainTextureOffset = new Vector2(offset, 0);
-}
-    
+        }
+ }   
 `   
 
 
