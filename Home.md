@@ -9,6 +9,7 @@
 - Background Render Code
 
 `        offset += Time.deltaTime * speed;`
+- 조절 할 수 있는 Offset을 적용함. => 백그라운드의 움직임이 곧 캐릭터의 움직임 속도로 반영되어 보임.
 `        render.material.mainTextureOffset = new Vector2(offset, 0);`
 
 ## 캐릭터
