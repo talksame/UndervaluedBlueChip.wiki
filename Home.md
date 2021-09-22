@@ -9,6 +9,7 @@
 - Background Render Code
 
 `        offset += Time.deltaTime * speed;
+
         render.material.mainTextureOffset = new Vector2(offset, 0);`
 
 ## 캐릭터
