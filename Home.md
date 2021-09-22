@@ -7,6 +7,7 @@
 - MeshRender 를 반아오고, 매테리얼의 텍스쳐를 지정한 시간만큼의 속도로 이동시킨다.
 
 - Background Render Code
+
 `public class Background_Render : MonoBehaviour
 {
     private MeshRenderer render;
