@@ -8,28 +8,10 @@
 
 - Background Render Code
 
-`public class Background_Render : MonoBehaviour
-{
-    private MeshRenderer render;
+`        offset += Time.deltaTime * speed;
+        render.material.mainTextureOffset = new Vector2(offset, 0);`
 
-    private float offset;
-    public float speed;
-
-    // Start is called before the first frame update
-    void Start()
-    {
-        render = GetComponent<MeshRenderer>();
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        offset += Time.deltaTime * speed;
-        render.material.mainTextureOffset = new Vector2(offset, 0);
-        }
- }`
-
-## 캐릭터``
+## 캐릭터
 - PinchZoom의 영향으로 크기가 커지고 작아짐.
 - 스켈레톤 애니메이터로 구현됨.
 - 장애물과 접촉 시, IsTrigger에 의해서 현재 사이즈와 장애물 사이즈를 비교함.
