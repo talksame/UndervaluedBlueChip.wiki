@@ -6,10 +6,8 @@
 - Render Queue를 현재 그림과 동일한 길이로 지정하면, 자연스러운 스크롤이 완성이 된다.
 - MeshRender 를 반아오고, 매테리얼의 텍스쳐를 지정한 시간만큼의 속도로 이동시킨다.
 
-- Background Render Code
-
-`        offset += Time.deltaTime * speed;`
-- 조절 할 수 있는 Offset을 적용함. => 백그라운드의 움직임이 곧 캐릭터의 움직임 속도로 반영되어 보임.
+- Background Render Code 중요부분
+> 조절 할 수 있는 Offset을 적용함. => 백그라운드의 움직임이 곧 캐릭터의 움직임 속도로 반영되어 보임.
 `        render.material.mainTextureOffset = new Vector2(offset, 0);`
 
 ## 캐릭터
