@@ -8,9 +8,8 @@
 
 - Background Render Code
 
-`        offset += Time.deltaTime * speed;
-
-        render.material.mainTextureOffset = new Vector2(offset, 0);`
+`        offset += Time.deltaTime * speed;`
+`        render.material.mainTextureOffset = new Vector2(offset, 0);`
 
 ## 캐릭터
 - PinchZoom의 영향으로 크기가 커지고 작아짐.
