@@ -8,8 +8,7 @@
 
 - Background Render Code
 
-`
-public class Background_Render : MonoBehaviour
+`public class Background_Render : MonoBehaviour
 {
     private MeshRenderer render;
 
@@ -28,9 +27,7 @@ public class Background_Render : MonoBehaviour
         offset += Time.deltaTime * speed;
         render.material.mainTextureOffset = new Vector2(offset, 0);
         }
- }   
-`   
-
+ }`
 
 ## 캐릭터``
 - PinchZoom의 영향으로 크기가 커지고 작아짐.
