@@ -6,6 +6,7 @@
 - Render Queue를 현재 그림과 동일한 길이로 지정하면, 자연스러운 스크롤이 완성이 된다.
 - MeshRender 를 반아오고, 매테리얼의 텍스쳐를 지정한 시간만큼의 속도로 이동시킨다.
 
+- Background Render Code
 `public class Background_Render : MonoBehaviour
 {
     private MeshRenderer render;
@@ -25,7 +26,8 @@
         offset += Time.deltaTime * speed;
         render.material.mainTextureOffset = new Vector2(offset, 0);
     
-`
+`   
+
 
 ## 캐릭터``
 - PinchZoom의 영향으로 크기가 커지고 작아짐.
