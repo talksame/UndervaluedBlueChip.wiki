@@ -8,7 +8,8 @@
 
 - Background Render Code
 
-`public class Background_Render : MonoBehaviour
+`
+public class Background_Render : MonoBehaviour
 {
     private MeshRenderer render;
 
